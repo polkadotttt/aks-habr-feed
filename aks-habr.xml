@@ -1,0 +1,68 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<yml_catalog date="2026-12-08 15:12">
+    <shop>
+        <name>Курсы Акселератора АКС</name>
+        <company>Акселератор АКС</company>
+        <url>https://akseleratoraks.ru/</url>
+        <currencies>
+            <currency id="RUB" rate="1"/>
+        </currencies>
+        <offers>
+            <offer id="aks-accelerator" available="true">
+                <name>Акселератор АКС Дмитрия Ковпака</name>
+                <url>https://dimakovpak.ru/4uroka?utm_source=habr&amp;utm_medium=partner&amp;utm_campaign=aks</url>
+                <picture>https://polkadotttt.github.io/aks-habr-feed/aks-cover.png</picture>
+                <price>690000</price>
+                <oldprice>690000</oldprice>
+                <currencyId>RUB</currencyId>
+                <specialization>Бизнес и менеджмент</specialization>
+                <param name="Дата начала">По мере набора группы</param>
+                <duration unit="month">3</duration>
+                <skills>
+                    <skill id="1">Продвижение на маркетплейсах</skill>
+                    <skill id="2">Wildberries</skill>
+                    <skill id="3">Ozon</skill>
+                    <skill id="4">Аналитика маркетплейсов</skill>
+                    <skill id="5">Управление бизнесом</skill>
+                    <skill id="6">Развитие бизнеса</skill>
+                    <skill id="7">E-commerce бизнес</skill>
+                    <skill id="8">Управление командами</skill>
+                    <skill id="9">Финансовый менеджмент</skill>
+                    <skill id="10">Управление продажами</skill>
+                    <skill id="11">Логистика</skill>
+                    <skill id="12">Юнит-экономика</skill>
+                    <skill id="13">Финансовое планирование</skill>
+                    <skill id="14">Делегирование</skill>
+                    <skill id="15">Брендинг</skill>
+                    <skill id="16">Стратегическое планирование</skill>
+                    <skill id="17">Управление персоналом</skill>
+                </skills>
+                <description>&lt;p&gt;Акселератор АКС Дмитрия Ковпака — трёхмесячная программа развития товарного бизнеса для действующих селлеров Wildberries и Ozon с оборотом от 1 млн рублей в месяц.&lt;/p&gt;
+&lt;p&gt;Шесть модулей сочетают очное участие в Москве, онлайн-трансляции для команды и записи. Предусмотрены задания по собственному бизнесу, сопровождение кураторов, обратная связь наставника и групповые разборы.&lt;/p&gt;
+&lt;p&gt;Программа обучения:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Карточки товаров и продажи: ассортиментная матрица, акции, отзывы, анализ аудитории и упаковка товара.&lt;/li&gt;
+&lt;li&gt;Экономика и поставки: расчёт юнит-экономики, планирование финансов, оборачиваемость, логистика, закупки в Китае и работа с поставщиками.&lt;/li&gt;
+&lt;li&gt;Продвижение: внутренние и внешние рекламные каналы, блогеры, оценка окупаемости рекламы и инструменты автоматизации.&lt;/li&gt;
+&lt;li&gt;Развитие бренда: позиционирование, оформление и защита товарного знака, упаковка и ценообразование.&lt;/li&gt;
+&lt;li&gt;Команда и масштабирование: найм, делегирование, регламенты, распределение ответственности и управление по показателям.&lt;/li&gt;
+&lt;li&gt;Стратегия и инвестиции: финансовая модель, план развития, подготовка презентации проекта и привлечение инвесторов.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;В программе рассматривается применение ИИ для контента, аналитики, рекламы и подготовки презентаций. Участники получают рабочие таблицы, шаблоны и материалы для внедрения в своём проекте.&lt;/p&gt;
+&lt;p&gt;Тариф «ОСНОВНОЙ»: 690 000 рублей. Рассрочка — 3 платежа по 250 000 рублей.&lt;/p&gt;</description>
+                <param name="Оплата в рассрочку">Да</param>
+                <param name="Формат занятий">offline</param>
+                <city>Москва</city>
+                <target>Развить навыки</target>
+                <param name="Выдаётся сертификат">Да</param>
+                <param name="Помощь с трудоустройством">Нет</param>
+                <type>Курс</type>
+                <param name="Бесплатная часть">Нет</param>
+                <param name="Наличие ментора">Да</param>
+                <param name="Наличие куратора">Да</param>
+                <param name="Индивидуальный формат обучения">Нет</param>
+                <param name="Групповой формат обучения">Да</param>
+            </offer>
+        </offers>
+    </shop>
+</yml_catalog>
