@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='UTF-8'?>
-<yml_catalog date="2026-12-08 15:12">
+<yml_catalog date="2026-12-11 18:12">
     <shop>
         <name>Курсы Акселератора АКС</name>
         <company>Акселератор АКС</company>
@@ -9,8 +9,8 @@
         </currencies>
         <offers>
             <offer id="aks-accelerator" available="true">
-                <name>Акселератор АКС Дмитрия Ковпака</name>
-                <url>https://dimakovpak.ru/4uroka?utm_source=habr&amp;utm_medium=partner&amp;utm_campaign=aks</url>
+                <name>Акселератор АКС Дмитрия Ковпака — тариф «Основной»</name>
+                <url>https://dimakovpak.ru/accelerator?utm_source=habr&amp;utm_medium=partner&amp;utm_campaign=aks</url>
                 <picture>https://polkadotttt.github.io/aks-habr-feed/aks-cover.png</picture>
                 <price>690000</price>
                 <oldprice>690000</oldprice>
@@ -51,6 +51,8 @@
 &lt;p&gt;В программе рассматривается применение ИИ для контента, аналитики, рекламы и подготовки презентаций. Участники получают рабочие таблицы, шаблоны и материалы для внедрения в своём проекте.&lt;/p&gt;
 &lt;p&gt;Тариф «ОСНОВНОЙ»: 690 000 рублей. Рассрочка — 3 платежа по 250 000 рублей.&lt;/p&gt;</description>
                 <param name="Оплата в рассрочку">Да</param>
+                <param name="Период рассрочки">3</param>
+                <param name="Ежемесячный платеж">250000</param>
                 <param name="Формат занятий">offline</param>
                 <city>Москва</city>
                 <target>Развить навыки</target>
